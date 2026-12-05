@@ -1,0 +1,105 @@
+{
+  "company": "Vishaltechnopower",
+  "rows": [
+    {
+      "name": "Ajay Kantilal Kakad",
+      "acc": "322502010024861",
+      "ifsc": "UBIN0532258",
+      "bank": "Union bank of india",
+      "branch": "GHULEWADI",
+      "site": "GUJRAT",
+      "type": "Engineer Expenses",
+      "amt": 8471,
+      "remarks": "Expenses Dated 18/11/2026 to 05/12/2026\nFooding 2100\nTrain Ticket With Fine 1590\nHotel Room Charges 1500"
+    },
+    {
+      "name": "Balram Kumar",
+      "acc": "35502048976",
+      "ifsc": "SBIN0002971",
+      "bank": "State Bank of India",
+      "branch": "Champaran Madhuban",
+      "site": "VOCPA",
+      "type": "Engineer Expenses",
+      "amt": 9080,
+      "remarks": "Expenses Dated 26/11/2026 to 03/12/2026\nHotel Room Charges 3600"
+    },
+    {
+      "name": "Brajendra Yadav",
+      "acc": "4044136168",
+      "ifsc": "CBIN0283297",
+      "bank": "Central Bank of India",
+      "branch": "SVJIC LALITPUR",
+      "site": "INDIAN RAILWAY NAGPUR",
+      "type": "Engineer Expenses",
+      "amt": 950,
+      "remarks": "Expenses Dated 27/11/2026 & 30/11/2026\n"
+    },
+    {
+      "name": "Chandra Prakash",
+      "acc": "36077908619",
+      "ifsc": "SBIN0015131",
+      "bank": "State Bank Of India",
+      "branch": "Chhanbey",
+      "site": "IOCL DSO DAK EXPRESSWAY",
+      "type": "Engineer Expenses",
+      "amt": 1050,
+      "remarks": "Expenses Dated 27/11/2026 to 03/12/2026\nHydra Payment 29000\nAuto 1650\n"
+    },
+    {
+      "name": "Durgesh Kumar Yadav",
+      "acc": "660702010009875",
+      "ifsc": "UBIN0566071",
+      "bank": "Union bank of india",
+      "branch": "Chandauli up",
+      "site": "AAI CHANDIGARH",
+      "type": "Engineer Expenses",
+      "amt": 5202,
+      "remarks": "Expenses Dated 22/11/2026 to 05/12/2026\nMaterial Purchase 767\nStamp 300"
+    },
+    {
+      "name": "Karan Srivastava",
+      "acc": "7593000100017739",
+      "ifsc": "PUNB0759300",
+      "bank": "Punjab National Bank",
+      "branch": "Mirzapur",
+      "site": "IOCL DSO DAK EXPRESSWAY",
+      "type": "Engineer Expenses",
+      "amt": 5235,
+      "remarks": "Expenses Dated 27/11/2026 to 03/12/2026\n"
+    },
+    {
+      "name": "Pramod Kumar",
+      "acc": "10170550839",
+      "ifsc": "IDFB0021007",
+      "bank": "IDFC FIRST Bank",
+      "branch": "Gurgaon",
+      "site": "GAIL Vijaypur",
+      "type": "Engineer Expenses",
+      "amt": 3818,
+      "remarks": "Expenses Dated 27/11/2026 to 03/12/2026\nMaterial Purchase 1718"
+    },
+    {
+      "name": "Shivaji Chaurasiya",
+      "acc": "035801567230",
+      "ifsc": "ICIC0000358",
+      "bank": "ICICI Bank",
+      "branch": "Gurgaon",
+      "site": "HPCL ANANTAPUR",
+      "type": "Engineer Expenses",
+      "amt": 9590,
+      "remarks": "Expenses Dated 28/11/2026 to 04/12/2026\nHydra Payment 6000\nSafety Shoes & Helmet 1440"
+    },
+    {
+      "name": "SUNIL KUMAR",
+      "acc": "34370100009849",
+      "ifsc": "BARB0PINDRA",
+      "bank": "Bank of Baroda",
+      "branch": "BRANCH",
+      "site": "AAI VARANASI",
+      "type": "Engineer Expenses",
+      "amt": 1392,
+      "remarks": "Expenses Dated 04/12/2026\n"
+    }
+  ],
+  "savedAt": "2026-12-05T09:26:41.732Z"
+}
