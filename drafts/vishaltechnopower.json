@@ -99,7 +99,18 @@
       "type": "Engineer Expenses",
       "amt": 1392,
       "remarks": "Expenses Dated 04/12/2026\n"
+    },
+    {
+      "name": "Ritu",
+      "acc": "7801001500002877",
+      "ifsc": "PUNB0370300",
+      "bank": "Punjab National Bank",
+      "branch": "Arya nagar railway colony gzp",
+      "site": "Office",
+      "type": "Day Book",
+      "amt": 8000,
+      "remarks": "Advance Payment For Office Expenses"
     }
   ],
-  "savedAt": "2026-12-05T09:26:41.732Z"
+  "savedAt": "2026-12-05T09:27:56.971Z"
 }
