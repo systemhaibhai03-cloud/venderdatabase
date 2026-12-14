@@ -1,0 +1,204 @@
+{
+  "company": "Vishaltechnopower",
+  "rows": [
+    {
+      "name": "ABHAY KUMAR",
+      "acc": "34953502357",
+      "ifsc": "SBIN0011195",
+      "bank": "State Bank of India",
+      "branch": "DOHRIGHAT",
+      "site": "BPCL Chembu",
+      "type": "Engineer Expenses",
+      "amt": 1265,
+      "remarks": "Expenses Dated 29/11/2026 to 12/12/2026\n"
+    },
+    {
+      "name": "Ajay Kantilal Kakad",
+      "acc": "322502010024861",
+      "ifsc": "UBIN0532258",
+      "bank": "Union bank of india",
+      "branch": "GHULEWADI",
+      "site": "Meerut Solar Project",
+      "type": "Engineer Expenses",
+      "amt": 4836,
+      "remarks": "Expenses Dated 07/12/2026 to 12/12/2026\nFooding Charges 1500\nRapido Charges 1186\n"
+    },
+    {
+      "name": "Balram Kumar",
+      "acc": "35502048976",
+      "ifsc": "SBIN0002971",
+      "bank": "State Bank of India",
+      "branch": "Champaran Madhuban",
+      "site": "VOCPA",
+      "type": "Engineer Expenses",
+      "amt": 12260,
+      "remarks": "Expenses Dated 05/12/2026 to 11/12/2026\nFooding Charges 1400\nHotel Room Charges 5000"
+    },
+    {
+      "name": "Chandra Shekhar",
+      "acc": "731910110002340",
+      "ifsc": "BKID0007319",
+      "bank": "Bank Of India",
+      "branch": "Unnao",
+      "site": "BPCL Chembu",
+      "type": "Engineer Expenses",
+      "amt": 15886,
+      "remarks": "Expenses Dated 04/12/2026 to 12/12/2026\nFooding Charges 3000\nHotel Room Charges 5200\nRapido Charges 4159"
+    },
+    {
+      "name": "Chandra Prakash",
+      "acc": "36077908619",
+      "ifsc": "SBIN0015131",
+      "bank": "State Bank Of India",
+      "branch": "Chhanbey",
+      "site": "IOCL DSO DAK EXPRESSWAY",
+      "type": "Engineer Expenses",
+      "amt": 4526,
+      "remarks": "Expenses Dated 04/12/2026 to 10/12/2026\nHotel Room Charges 600"
+    },
+    {
+      "name": "Durgesh Kumar Yadav",
+      "acc": "660702010009875",
+      "ifsc": "UBIN0566071",
+      "bank": "Union bank of india",
+      "branch": "Chandauli up",
+      "site": "AAI CHANDIGARH",
+      "type": "Engineer Expenses",
+      "amt": 8775,
+      "remarks": "Expenses Dated 06/12/2026 13/12/2026\nMaterial Purchase 5130"
+    },
+    {
+      "name": "Keshav Krishnamurti",
+      "acc": "38469058785",
+      "ifsc": "SBIN0002909",
+      "bank": "State Bank of India",
+      "branch": "Lakhminia Station Road",
+      "site": "IOCL Jatni",
+      "type": "Engineer Expenses",
+      "amt": 19362,
+      "remarks": "Expenses Dated 03/12/2026 to 12/12/2026\nHotel Room Charges 600\nRoom Rent 1 month 6500\nLabour Payment 9000\nFooding Charges 900"
+    },
+    {
+      "name": "KUNAL KRISHNA MURTI",
+      "acc": "13600110018781",
+      "ifsc": "UCBA0001360",
+      "bank": "UCO Bank",
+      "branch": "SADANANDPUR",
+      "site": "IOCL Jatni",
+      "type": "Engineer Expenses",
+      "amt": 2950,
+      "remarks": "Expenses Dated 07/12/2026 to 10/12/2026\nLabour Payment 700\nMaterial Purchase 850"
+    },
+    {
+      "name": "Koushik Marri",
+      "acc": "34465067522",
+      "ifsc": "SBIN0011122",
+      "bank": "State Bank of India",
+      "branch": "KADAPA TREASURY, KADAPA",
+      "site": "IR VISHAKHAPATNAM",
+      "type": "Engineer Expenses",
+      "amt": 939,
+      "remarks": "Expenses Dated 07/12/2026 to 10/12/2026"
+    },
+    {
+      "name": "Nitish Kumar",
+      "acc": "42083634165",
+      "ifsc": "SBIN0050324",
+      "bank": "State Bank Of India",
+      "branch": "Noida",
+      "site": "SALBONI",
+      "type": "Engineer Expenses",
+      "amt": 2620,
+      "remarks": "Expenses Dated 27/11/2026 to 09/12/2026\n"
+    },
+    {
+      "name": "Pramod Kumar",
+      "acc": "10170550839",
+      "ifsc": "IDFB0021007",
+      "bank": "IDFC FIRST Bank",
+      "branch": "Gurgaon",
+      "site": "GAIL Vijaypur",
+      "type": "Engineer Expenses",
+      "amt": 2185,
+      "remarks": "Expenses Dated 04/12/2026 to 10/12/2026\nMaterial Purchase 485"
+    },
+    {
+      "name": "Rajiv Kumar",
+      "acc": "20185289355",
+      "ifsc": "FINO0009002",
+      "bank": "Fino Payment Bank",
+      "branch": "Juinagar Branch",
+      "site": "BPCL Chembu",
+      "type": "Engineer Expenses",
+      "amt": 8459,
+      "remarks": "Expenses Dated 07/12/2026 to 14/12/2026\nMaterial Purchase 5335\nCycle Transport Charges 450"
+    },
+    {
+      "name": "Ravikant",
+      "acc": "360702120003079",
+      "ifsc": "UBIN0536075",
+      "bank": "Union bank of india",
+      "branch": "Varanasi",
+      "site": "IOCL PANIPAT COMPLEX",
+      "type": "Engineer Expenses",
+      "amt": 2110,
+      "remarks": "Expenses Dated 07/12/2026 to 12/12/2026\n"
+    },
+    {
+      "name": "Shivaji Chaurasiya",
+      "acc": "035801567230",
+      "ifsc": "ICIC0000358",
+      "bank": "ICICI Bank",
+      "branch": "Gurgaon",
+      "site": "HPCL ANANTAPUR",
+      "type": "Engineer Expenses",
+      "amt": 4240,
+      "remarks": "Expenses Dated 05/12/2026 to 11/12/2026\nMaterial Purchase 2500"
+    },
+    {
+      "name": "Shubham Kumar",
+      "acc": "520101040255103",
+      "ifsc": "UBIN0562467",
+      "bank": "Union Bank of India",
+      "branch": "CHAPRA ROAD SIWAN",
+      "site": "IOCL PANIPAT COMPLEX",
+      "type": "Engineer Expenses",
+      "amt": 1080,
+      "remarks": "Expenses Dated 07/12/2026 to 12/12/2026"
+    },
+    {
+      "name": "Sunil Kumar",
+      "acc": "34370100009849",
+      "ifsc": "BARBOPINDRA",
+      "bank": "",
+      "branch": "",
+      "site": "AAI VARANASI",
+      "type": "Engineer Expenses",
+      "amt": 860,
+      "remarks": "Expenses Dated 08/12/2026 & 09/12/2026"
+    },
+    {
+      "name": "Ritu",
+      "acc": "7801001500002877",
+      "ifsc": "PUNB0370300",
+      "bank": "Punjab National Bank",
+      "branch": "Arya nagar railway colony gzp",
+      "site": "Office",
+      "type": "Day Book",
+      "amt": 8000,
+      "remarks": "ADVANCE PAYMENT FOR OFFICE DAILY EXPENSES"
+    },
+    {
+      "name": "Convenience Tours & Travels",
+      "acc": "03802560000747",
+      "ifsc": "HDCF0000380",
+      "bank": "",
+      "branch": "",
+      "site": "Office",
+      "type": "Vendor",
+      "amt": 15720,
+      "remarks": "Tours & Travels Payment For Flight Ticket \nChandra Shekhar - Flight Mumbai To Delhi \nInvoice No. 4509, Dated 10/12/2026\nNet Payable Amount - 15720   "
+    }
+  ],
+  "savedAt": "2026-12-14T09:43:30.921Z"
+}
