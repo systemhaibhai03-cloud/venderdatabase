@@ -1,0 +1,39 @@
+{
+  "company": "Vishaltechnopower",
+  "rows": [
+    {
+      "name": "Abhay Kumar",
+      "acc": "34953502357",
+      "ifsc": "SBIN0011195",
+      "bank": "State Bank of India",
+      "branch": "DOHRIGHAT",
+      "site": "BPCL Chembu",
+      "type": "Engineer Expenses",
+      "amt": 2490,
+      "remarks": "Expenses Dated 14/12/2026 to 19/12/2026\nPlate Cutting 1300 /-"
+    },
+    {
+      "name": "Ajay Kantilal Kakad",
+      "acc": "322502010024861",
+      "ifsc": "UBIN0532258",
+      "bank": "Union bank of india",
+      "branch": "GHULEWADI",
+      "site": "Meerut Solar Project",
+      "type": "Engineer Expenses",
+      "amt": 23765,
+      "remarks": "Expenses Dated 14/12/2026 to 20/12/2026\nCivil Material 11060\nTransport Charges 5000\nFooding 2100\n"
+    },
+    {
+      "name": "Balram Kumar",
+      "acc": "35502048976",
+      "ifsc": "SBIN0002971",
+      "bank": "State Bank of India",
+      "branch": "Champaran Madhuban",
+      "site": "VOCPA",
+      "type": "Engineer Expenses",
+      "amt": 15653,
+      "remarks": "Expenses Dated 12/12/2026 to 18/12/2026\nFooding 1400\nHotel Room Charges 8778"
+    }
+  ],
+  "savedAt": "2026-12-21T07:51:58.692Z"
+}
