@@ -33,7 +33,139 @@
       "type": "Engineer Expenses",
       "amt": 15653,
       "remarks": "Expenses Dated 12/12/2026 to 18/12/2026\nFooding 1400\nHotel Room Charges 8778"
+    },
+    {
+      "name": "Brajendra Yadav",
+      "acc": "35502048976",
+      "ifsc": "CBIN0283297",
+      "bank": "Central Bank of India",
+      "branch": "SVJIC LALITPUR",
+      "site": "IR NAGPUR",
+      "type": "Engineer Expenses",
+      "amt": 12185,
+      "remarks": "Expenses Dated 06/12/2026 to 18/12/2026\nHotel Room Charges 12450\nCourier Charges 2250\nTrain Ticket 485"
+    },
+    {
+      "name": "Chandra Prakash",
+      "acc": "36077908619",
+      "ifsc": "SBIN0015131",
+      "bank": "State Bank Of India",
+      "branch": "Chhanbey",
+      "site": "IOCL DSO DAK EXPRESSWAY",
+      "type": "Engineer Expenses",
+      "amt": 4990,
+      "remarks": "Expenses Dated 11/12/2026 to 18/12/2026\nMaterial Purchase 1400\nLabour Payment 300"
+    },
+    {
+      "name": "Durgesh Kumar Yadav",
+      "acc": "660702010009875",
+      "ifsc": "UBIN0566071",
+      "bank": "Union bank of india",
+      "branch": "Chandauli up",
+      "site": "AAI CHANDIGARH",
+      "type": "Engineer Expenses",
+      "amt": 7443,
+      "remarks": "Expenses Dated 14/12/2026 to 19/12/2026\nMaterial Purchase 5463"
+    },
+    {
+      "name": "Keshav Krishnamurti",
+      "acc": "38469058785",
+      "ifsc": "SBIN0002909",
+      "bank": "State Bank of India",
+      "branch": "Lakhminia Station Road",
+      "site": "IOCL Jatni",
+      "type": "Engineer Expenses",
+      "amt": 15390,
+      "remarks": "Expenses Dated 14/12/2026 to 20/12/2026\nLabour Payment 6000\nHotel Room Charges 2400\nFooding 1500 \nAuto 1570"
+    },
+    {
+      "name": "Kunal Krishna Murti",
+      "acc": "13600110018781",
+      "ifsc": "UCBA0001360",
+      "bank": "UCO Bank",
+      "branch": "SADANANDPUR",
+      "site": "IOCL Jatni",
+      "type": "Engineer Expenses",
+      "amt": 3892,
+      "remarks": "Expenses Dated 11/12/2026 to 19/12/2026"
+    },
+    {
+      "name": "Koushik Marri",
+      "acc": "34465067522",
+      "ifsc": "SBIN0011122",
+      "bank": "State Bank of India",
+      "branch": "KADAPA TREASURY, KADAPA",
+      "site": "IR VISAKHAPATNAM",
+      "type": "Engineer Expenses",
+      "amt": 834,
+      "remarks": "Expenses Dated 15/12/2026 to 16/12/2026"
+    },
+    {
+      "name": "Pramod Kumar",
+      "acc": "10170550839",
+      "ifsc": "IDFB0021007",
+      "bank": "IDFC FIRST Bank",
+      "branch": "Gurgaon",
+      "site": "GAIL Vijaypur",
+      "type": "Engineer Expenses",
+      "amt": 5120,
+      "remarks": "Expenses Dated 11/12/2026 to 17/12/2026 \nMaterial Purchase 5120"
+    },
+    {
+      "name": "Ravikant",
+      "acc": "360702120003079",
+      "ifsc": "UBIN0536075",
+      "bank": "Union bank of india",
+      "branch": "Varanasi",
+      "site": "IOCL PANIPAT COMPLEX",
+      "type": "Engineer Expenses",
+      "amt": 3550,
+      "remarks": "Expenses Dated 14/12/2026 to 19/12/2026\nMaterial Purchase 2330"
+    },
+    {
+      "name": "Rajiv Kumar",
+      "acc": "20185289355",
+      "ifsc": "FINO0009002",
+      "bank": "Fino Payment Bank",
+      "branch": "Juinagar Branch",
+      "site": "BPCL Chembu",
+      "type": "Engineer Expenses",
+      "amt": 2018,
+      "remarks": "Expenses Dated 14/12/2026 to 19/12/2026\n"
+    },
+    {
+      "name": "Shivaji Chaurasiya",
+      "acc": "035801567230",
+      "ifsc": "ICIC0000358",
+      "bank": "ICICI Bank",
+      "branch": "Gurgaon",
+      "site": "HPCL ANANTAPUR",
+      "type": "Engineer Expenses",
+      "amt": 3062,
+      "remarks": "Expenses Dated 12/12/2026 to 18/12/2026"
+    },
+    {
+      "name": "Shubham Kumar",
+      "acc": "520101040255103",
+      "ifsc": "UBIN0562467",
+      "bank": "Union Bank of India",
+      "branch": "CHAPRA ROAD SIWAN",
+      "site": "IOCL PANIPAT COMPLEX",
+      "type": "",
+      "amt": 1740,
+      "remarks": "Expenses Dated 14/12/2026 to 17/12/2026\nLabour Gates Pass 250\nMaterial Purchase 150\n"
+    },
+    {
+      "name": "Vicky Kumar",
+      "acc": "3364436882",
+      "ifsc": "CBIN0283005",
+      "bank": "Central Bank of India",
+      "branch": "Devapur",
+      "site": "IR VISAKHAPATNAM",
+      "type": "Engineer Expenses",
+      "amt": 17956,
+      "remarks": "Expenses Dated 01/12/2026 to 18/12/2026\nRapido Charges 25068\nHotel Room Charges 6056"
     }
   ],
-  "savedAt": "2026-12-21T07:52:06.892Z"
+  "savedAt": "2026-12-21T08:13:27.339Z"
 }
