@@ -33,7 +33,73 @@
       "type": "Engineer Expenses",
       "amt": 6070,
       "remarks": "Expenses Dated 21/12/2026 to 28/12/2026\nMaterial Purchase 1920\nVehicles Charges 1000"
+    },
+    {
+      "name": "Kunal Krishna Murti",
+      "acc": "660702010009875",
+      "ifsc": "UCBA0001360",
+      "bank": "UCO Bank",
+      "branch": "SADANANDPUR",
+      "site": "IOCL Jatni",
+      "type": "Engineer Expenses",
+      "amt": 5600,
+      "remarks": "Expenses Dated 21/12/2026 to 26/12/2026\nLabour Payment 3800"
+    },
+    {
+      "name": "Abhay Kumar",
+      "acc": "34953502357",
+      "ifsc": "SBIN0011195",
+      "bank": "State Bank of India",
+      "branch": "DOHRIGHAT",
+      "site": "BPCL Chembu",
+      "type": "Engineer Expenses",
+      "amt": 1700,
+      "remarks": "Expenses Dated 21/12/2026 to 26/12/2026"
+    },
+    {
+      "name": "Rajiv Kumar",
+      "acc": "20185289355",
+      "ifsc": "FINO0009002",
+      "bank": "Fino Payment Bank",
+      "branch": "Juinagar Branch",
+      "site": "BPCL Chembu",
+      "type": "Engineer Expenses",
+      "amt": 2700,
+      "remarks": "Expenses Dated 21/12/2026 to 26/12/2026\nJB Hole Payment 800\nPlate Cutting 1300"
+    },
+    {
+      "name": "Ajay Kantilal Kakad",
+      "acc": "322502010024861",
+      "ifsc": "UBIN0532258",
+      "bank": "Union bank of india",
+      "branch": "GHULEWADI",
+      "site": "Meerut Solar Project",
+      "type": "Engineer Expenses",
+      "amt": 21303,
+      "remarks": "Expenses Dated 21/12/2026 to 27/12/2026\nFooding Charges  2100\nPorter 1500\nChallan Payment 3275(Vidiyu Surrakhsha Payment)\nSolar Panel Unloading 1200\nPVC Conduit Pipe 1550\nDC CABLE 4680\n"
+    },
+    {
+      "name": "Karan Srivastava",
+      "acc": "7593000100017739",
+      "ifsc": "PUNB0759300",
+      "bank": "Punjab National Bank",
+      "branch": "Mirzapur",
+      "site": "IOCL DSO DAK & Delhi Transco Limited",
+      "type": "Engineer Expenses",
+      "amt": 4222,
+      "remarks": "Expenses Dated 04/12/2026 to 24/12/2026\n"
+    },
+    {
+      "name": "Pramod Kumar",
+      "acc": "10170550839",
+      "ifsc": "IDFB0021007",
+      "bank": "IDFC FIRST Bank",
+      "branch": "Gurgaon",
+      "site": "GAIL Vijaypur",
+      "type": "Engineer Expenses",
+      "amt": 3735,
+      "remarks": "Expenses Dated 18/12/2026 to 24/12/2026\nMaterial Purchase 1965"
     }
   ],
-  "savedAt": "2026-12-28T14:08:48.107Z"
+  "savedAt": "2026-12-28T14:24:40.843Z"
 }
