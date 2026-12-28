@@ -1,0 +1,39 @@
+{
+  "company": "Vishaltechnopower",
+  "rows": [
+    {
+      "name": "Chandra Prakash",
+      "acc": "36077908619",
+      "ifsc": "SBIN0015131",
+      "bank": "State Bank Of India",
+      "branch": "Chhanbey",
+      "site": "IOCL DSO DAK EXPRESSWAY",
+      "type": "Engineer Expenses",
+      "amt": 13060,
+      "remarks": "Expenses Dated 18/12/2026 to 24/12/2026\nMaterial Purchase 200\nCab Charges 1800\nHelper Payment 200\nVCB Panel Unload 7000"
+    },
+    {
+      "name": "Shivam Kumar",
+      "acc": "481910110011213",
+      "ifsc": "BKID0004819",
+      "bank": "Bank of India",
+      "branch": "RAMGARH CANTT",
+      "site": "AAI SALEM",
+      "type": "Engineer Expenses",
+      "amt": 858,
+      "remarks": "Expenses Dated 21/12/2026 to 25/12/2026"
+    },
+    {
+      "name": "Durgesh Kumar Yadav",
+      "acc": "660702010009875",
+      "ifsc": "UBIN0566071",
+      "bank": "Union bank of india",
+      "branch": "Chandauli up",
+      "site": "AAI CHANDIGARH & IIT ROPAR",
+      "type": "Engineer Expenses",
+      "amt": 6070,
+      "remarks": "Expenses Dated 21/12/2026 to 28/12/2026\nMaterial Purchase 1920\nVehicles Charges 1000"
+    }
+  ],
+  "savedAt": "2026-12-28T14:08:48.107Z"
+}
