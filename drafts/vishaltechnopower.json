@@ -132,7 +132,95 @@
       "type": "Engineer Expenses",
       "amt": 21080,
       "remarks": "Expenses Dated 19/12/2026 to 25/121/2026\nFooding Charges 1600\nHotel Room Charges 6100\nHydra Payment 4500"
+    },
+    {
+      "name": "Shubham Kumar",
+      "acc": "35502048976",
+      "ifsc": "UBIN0562467",
+      "bank": "Union Bank of India",
+      "branch": "CHAPRA ROAD SIWAN",
+      "site": "Iocl Panipat Complex",
+      "type": "Engineer Expenses",
+      "amt": 1655,
+      "remarks": "Expenses Dated 21/12/2026 to 24/12/2026\nMaterial For Site 795"
+    },
+    {
+      "name": "Ravikant",
+      "acc": "360702120003079",
+      "ifsc": "UBIN0536075",
+      "bank": "Union bank of india",
+      "branch": "Varanasi",
+      "site": "Iocl Panipat Complex",
+      "type": "Engineer Expenses",
+      "amt": 3828,
+      "remarks": "Expenses Dated 21/12/2026 to 26/12/2026\nMaterial For Site 820\nCube Test Charges 1308"
+    },
+    {
+      "name": "Shivaji Chaurasiya",
+      "acc": "035801567230",
+      "ifsc": "ICIC0000358",
+      "bank": "ICICI Bank",
+      "branch": "Gurgaon",
+      "site": "HPCL ANANATPURA",
+      "type": "Engineer Expenses",
+      "amt": 5849,
+      "remarks": "Expenses Dated 12/12/2026 to 25/12/2026\n"
+    },
+    {
+      "name": "Nitish Kumar",
+      "acc": "42083634165",
+      "ifsc": "SBIN0050324",
+      "bank": "State Bank Of India",
+      "branch": "Noida",
+      "site": "SALBONI",
+      "type": "Engineer Expenses",
+      "amt": 3097,
+      "remarks": "Expenses Dated 10/12/2026 to 24/12/2026\nTrain Ticket 117"
+    },
+    {
+      "name": "Keshav Krishnamurti",
+      "acc": "38469058785",
+      "ifsc": "SBIN0002909",
+      "bank": "State Bank of India",
+      "branch": "Lakhminia Station Road",
+      "site": "IOCL Jatni",
+      "type": "Engineer Expenses",
+      "amt": 9685,
+      "remarks": "Expenses Dated 21/12/2026 to 26/12/2026\nFooding Charges 900\nMaterial Purchase (Soil) 3000\nLabour Payment 3800"
+    },
+    {
+      "name": "Ritu",
+      "acc": "7801001500002877",
+      "ifsc": "PUNB0370300",
+      "bank": "Punjab National Bank",
+      "branch": "Arya nagar railway colony gzp",
+      "site": "Office",
+      "type": "Day Book",
+      "amt": 8000,
+      "remarks": "Advance Payment For Office Expenses "
+    },
+    {
+      "name": "Shivam Kumar",
+      "acc": "481910110011213",
+      "ifsc": "BKID0004819",
+      "bank": "Bank of India",
+      "branch": "RAMGARH CANTT",
+      "site": "AAI SALEM",
+      "type": "Engineer Expenses",
+      "amt": 7500,
+      "remarks": "ROOM RENT PAYMENT FOR AAI SALEM SITE "
+    },
+    {
+      "name": "Shivam Kumar",
+      "acc": "481910110011213",
+      "ifsc": "BKID0004819",
+      "bank": "Bank of India",
+      "branch": "RAMGARH CANTT",
+      "site": "Indian Railway Visakhapatnam",
+      "type": "Vendor",
+      "amt": 6500,
+      "remarks": "Room Rent Payment For Indian Railway Visakhapatnam \nSite Engineer Name Marri Koushik"
     }
   ],
-  "savedAt": "2026-12-28T14:33:04.355Z"
+  "savedAt": "2026-12-28T14:47:25.706Z"
 }
