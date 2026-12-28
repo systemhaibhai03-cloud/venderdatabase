@@ -99,7 +99,40 @@
       "type": "Engineer Expenses",
       "amt": 3735,
       "remarks": "Expenses Dated 18/12/2026 to 24/12/2026\nMaterial Purchase 1965"
+    },
+    {
+      "name": "Brajendra Yadav",
+      "acc": "4044136168",
+      "ifsc": "CBIN0283297",
+      "bank": "Central Bank of India",
+      "branch": "SVJIC LALITPUR",
+      "site": "INDIAN RAILWAY NAGPUR",
+      "type": "Engineer Expenses",
+      "amt": 775,
+      "remarks": "Expenses Dated 23/12/2026 & 24/12/2026"
+    },
+    {
+      "name": "Vicky Kumar",
+      "acc": "3364436882",
+      "ifsc": "CBIN0283005",
+      "bank": "Central Bank of India",
+      "branch": "Devapur",
+      "site": "INDIAN RAILWAY NAGPUR",
+      "type": "Engineer Expenses",
+      "amt": 6877,
+      "remarks": "Expenses Dated 22/12/2026 to 24/12/2026\nFooding Charges  1500\nHotel Room Charges 2800\nRapido Charges 2377 "
+    },
+    {
+      "name": "Balram Kumar",
+      "acc": "35502048976",
+      "ifsc": "SBIN0002971",
+      "bank": "State Bank of India",
+      "branch": "Champaran Madhuban",
+      "site": "AAI SALEM",
+      "type": "Engineer Expenses",
+      "amt": 21080,
+      "remarks": "Expenses Dated 19/12/2026 to 25/121/2026\nFooding Charges 1600\nHotel Room Charges 6100\nHydra Payment 4500"
     }
   ],
-  "savedAt": "2026-12-28T14:24:40.843Z"
+  "savedAt": "2026-12-28T14:33:04.355Z"
 }
